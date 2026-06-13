@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me - Ahilan Pal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    color:#f4fbff;
+    background:linear-gradient(135deg,#071018,#0b1824,#08131d);
+    min-height:100vh;
+}
+
+/* HEADER */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(7,16,24,0.95);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.tabs{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.tabs button{
+    background:transparent;
+    border:1px solid transparent;
+    color:#b8c9d5;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.tabs button:hover,
+.tabs button.active{
+    color:white;
+    border-color:#00d4ff;
+    background:rgba(0,212,255,0.12);
+}
+
+/* PAGE */
+
+.page{
+    display:none;
+    max-width:1000px;
+    margin:40px auto;
+    padding:25px;
+}
+
+.page.active{
+    display:block;
+}
+
+/* CARD */
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 0 25px rgba(0,212,255,0.1);
+}
+
+h1{
+    margin-bottom:20px;
+    color:#00d4ff;
+}
+
+p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* WEBSITE BUTTONS */
+
+.links{
+    display:grid;
+    gap:15px;
+    margin-top:25px;
+}
+
+.links a{
+    text-decoration:none;
+}
+
+.links button{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#00d4ff,#0077ff);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.links button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,212,255,0.3);
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    color:#c5d7e0;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2rem;
+}
+
+.tabs{
+    justify-content:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="tabs">
+<button class="active" onclick="openTab('home', this)">Home</button>
+<button onclick="openTab('achievements', this)">My Achievements</button>
+<button onclick="openTab('about', this)">About Me</button>
+</div>
+</nav>
+</header>
+
+<!-- HOME -->
+
+<section id="home" class="page active">
+<div class="card hero">
+<h1>Hi! I am Ahilan Pal</h1>
+
+<p>
+Welcome to my personal website. I am passionate about web development
+and creating beautiful, user-friendly websites.
+</p>
+
+<p>
+I enjoy working with HTML, CSS and JavaScript, and I am always
+learning new technologies to improve my skills.
+</p>
+
+<p>
+    Welcome to My Website
+
+Hello and welcome!
+
+I'm Ahilan Pal, a young web developer from Kolkata, West Bengal, India. This website is a showcase of my journey,
+ achievements, projects, and passion for technology. I enjoy designing and building websites that are modern, informative, and 
+ easy to use. Through coding and creative problem-solving, I bring ideas to life and continuously challenge myself to learn new 
+ skills in web development. On this website, you can explore my achievements, discover some of the projects I have created, and 
+ learn more about my interests in technology, science, and innovation. From educational websites and school club platforms to 
+ newsletters and news portals, each project represents a step in my growth as a developer. Thank you for visiting my website. I 
+ hope you enjoy exploring my work and following my journey as a young developer.
+
+ <br>
+<b>Code. Create. Learn. Inspire.</b>
+
+</p>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="page">
+<div class="card">
+
+<h1>About Me</h1>
+
+<p>
+Hi! I am Ahilan Pal. I am a passionate web developer with a keen
+interest in creating dynamic and user-friendly websites.
+</p>
+
+<p>
+I am a young web developer based in Kolkata, West Bengal, India. From an early age, I developed 
+a strong interest in technology, programming, and creating websites. I enjoy turning ideas into interactive and user-friendly web 
+experiences using HTML, CSS, and JavaScript.
+
+As a student and child developer, I am constantly learning new skills and exploring different areas of technology. I have created 
+several projects, including educational websites, club websites, newsletters, and a child-friendly news portal. Through these 
+projects, I aim to make information more accessible, engaging, and enjoyable for young learners.
+</p>
+<p>I am passionate about innovation, problem-solving, and helping others through technology. In the future, I hope to expand my
+     knowledge of web development, contribute to meaningful projects, and inspire other young people to explore the exciting world
+      of coding.
+      <br>
+      
+    Web development has become one of my favorite hobbies and interests. I enjoy learning new programming concepts, experimenting with different designs, and turning ideas into real websites. What started as simple web pages has gradually grown into a deeper interest in creating complete and interactive online experiences. Every project I work on teaches me something new and helps me improve my skills.
+
+I primarily work with HTML, CSS, and JavaScript. These technologies allow me to design layouts, create attractive user interfaces, and add interactive features to websites. I enjoy exploring modern web design techniques, including responsive layouts, animations, glassmorphism effects, dark themes, and user-friendly navigation systems. My goal is to create websites that look professional, perform smoothly, and provide a great experience for visitors on both computers and mobile devices.
+
+One of the things I enjoy most about web development is the creative freedom it offers. A blank page can be transformed into anything from a personal portfolio to an educational platform, a newsletter, or a news website. I like planning projects from the ground up, thinking about how users will interact with them, and finding ways to make them engaging and easy to use. Seeing an idea come to life through code is one of the most rewarding parts of being a developer.
+
+I have created a variety of personal projects that allow me to practice and expand my abilities. Through these projects, I have gained experience in website structure, styling, layout design, content organization, and interactive features. Each project presents new challenges and opportunities to learn. I believe that the best way to improve as a developer is through continuous practice, experimentation, and curiosity.
+
+Beyond coding, I enjoy keeping up with new trends and developments in technology. The web is constantly evolving, and there is always something new to learn. Whether it is a design technique, a programming concept, or a new development tool, I enjoy exploring innovations that can help me build better websites. I believe that learning is a lifelong process, especially in the technology field.
+
+As I continue my journey in web development, I hope to create even more advanced and meaningful projects. My goal is to develop websites and applications that are useful, accessible, and enjoyable for people of all ages. I am excited about the opportunities that technology provides and look forward to expanding my knowledge, improving my skills, and sharing my work with others.
+
+
+<br>
+Thank you for visiting my website and learning more about my journey as a young developer.</p>
+
+
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements" class="page">
+<div class="card">
+
+<h1>My Achievements</h1>
+
+<p>🥇 Gold Medal – NSO 2023</p>
+
+<p>🥈 Silver Medal – EI ASSET Talent Search English Examination 2025</p>
+
+<p>
+In 2026, I plan to pursue further studies in web development and
+expand my skills. I have completed web development training and
+continue building projects to strengthen my portfolio.
+</p>
+<p>In 2026 I have over 10 websites on the web with different purposes.</p>
+
+<h2 style="margin-top:25px;color:#00d4ff;">
+My Websites
+</h2>
+
+<div class="links">
+
+<a href="https://ahilanpal64-cloud.github.io/cs-club/" target="_blank">
+<button>South Point High School CS Club</button>
+</a>
+
+<a href="https://ahilanpal64-cloud.github.io/science-club/" target="_blank">
+<button>South Point High School Science Club</button>
+</a>
+
+<a href="https://ahilanpal64-cloud.github.io/newsletter-ahilan/" target="_blank">
+<button>My Newsletter</button>
+</a>
+
+<a href="https://ahilanpal64-cloud.github.io/NEWSAREA-ahilan/" target="_blank">
+<button>Child-Friendly News Portal</button>
+</a>
+
+</div>
+
+</div>
+</section>
+
+<script>
+function openTab(tabId, button){
+
+let pages = document.querySelectorAll(".page");
+pages.forEach(page => page.classList.remove("active"));
+
+document.getElementById(tabId).classList.add("active");
+
+let buttons = document.querySelectorAll(".tabs button");
+buttons.forEach(btn => btn.classList.remove("active"));
+
+button.classList.add("active");
+}
+</script>
+
+</body>
+</html>
